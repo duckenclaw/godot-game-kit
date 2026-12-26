@@ -1,3 +1,11 @@
+<!-- brand:top -->
+![Godot Game Kit: Reusable addons for every genre.](.github/banner.png)
+
+![Godot 4.3](https://img.shields.io/badge/Godot-4.3-009b4c?labelColor=2e2e2e&logo=godotengine&logoColor=white) ![language GDScript](https://img.shields.io/badge/language-GDScript-009b4c?labelColor=2e2e2e) ![license MIT](https://img.shields.io/badge/license-MIT-009b4c?labelColor=2e2e2e)
+
+**[Portfolio](https://sen.duckenclaw.eu/portfolio/godot-game-kit)**
+<!-- /brand:top -->
+
 # godot-game-kit
 
 A modular ecosystem of reusable **Godot 4** addons, shared across game templates
@@ -79,3 +87,11 @@ See [`scripts/`](scripts/) and the roadmap below.
 ## License
 
 MIT — see [LICENSE](LICENSE). Each kit repo carries its own MIT license.
+
+<!-- brand:end -->
+---
+
+<a href="https://sen.duckenclaw.eu"><img src=".github/duckclaw-icon.png" width="40" alt="DuckenClaw"></a>
+
+Made by [DuckenClaw](https://sen.duckenclaw.eu), game developer and designer. More projects in my [portfolio](https://sen.duckenclaw.eu/portfolio).
+<!-- /brand:end -->
